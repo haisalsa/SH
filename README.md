@@ -121,10 +121,6 @@ The application follows a client-server architecture.
 
 ![About Me](screenshots/me.png)
 
-#### Education
-
-![Education](screenshots/education.png)
-
 #### Experience
 
 ![Work Experience](screenshots/experience.png)
