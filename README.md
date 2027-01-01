@@ -115,31 +115,27 @@ The application follows a client-server architecture.
 
 #### Homepage
 
-![Homepage](screenshots/homepage.png)
+![Homepage](screenshots/home.png)
 
 #### About Me
 
-![About Me](screenshots/about.png)
+![About Me](screenshots/me.png)
 
 #### Education
 
 ![Education](screenshots/education.png)
 
-#### Work Experience
+#### Experience
 
 ![Work Experience](screenshots/experience.png)
 
 #### Technical Skills
 
-![Technical Skills](screenshots/skills.png)
+![Technical Skills](screenshots/skill.png)
 
 #### Project Showcase
 
-![Project Showcase](screenshots/projects.png)
-
-#### Project Details
-
-![Project Details](screenshots/project-details.png)
+![Project Showcase](screenshots/project.png)
 
 #### Resume
 
@@ -153,39 +149,15 @@ The application follows a client-server architecture.
 
 #### Administrator Login
 
-![Administrator Login](screenshots/admin-login.png)
+![Administrator Login](screenshots/login.png)
 
 #### Dashboard Overview
 
 ![Dashboard Overview](screenshots/dashboard.png)
 
-#### Profile Management
-
-![Profile Management](screenshots/manage-profile.png)
-
-#### Education Management
-
-![Education Management](screenshots/manage-education.png)
-
-#### Experience Management
-
-![Experience Management](screenshots/manage-experience.png)
-
-#### Skills Management
-
-![Skills Management](screenshots/manage-skills.png)
-
 #### Project Management
 
-![Project Management](screenshots/manage-projects.png)
-
-#### Resume Management
-
-![Resume Management](screenshots/manage-resume.png)
-
-#### Contact Messages
-
-![Contact Messages](screenshots/messages.png)
+![Project Management](screenshots/manage.png)
 
 ## Known Limitations
 
