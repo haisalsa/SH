@@ -145,6 +145,10 @@ The application follows a client-server architecture.
 
 ![Contact](screenshots/contact.png)
 
+#### About Wabsite
+
+![Contact](screenshots/about.png)
+
 ### Administrator Interface
 
 #### Administrator Login
